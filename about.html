@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceBattles — Об игре</title>
+    
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='10' fill='%2360a5fa' /%3E%3Cellipse cx='16' cy='16' rx='15' ry='5' transform='rotate(-25 16 16)' stroke='%23ffffff' stroke-width='2' fill='none' /%3E%3C/svg%3E">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="10" fill="#60a5fa" />
+                <circle cx="16" cy="17" r="2" fill="#0f172a" />
+                <circle cx="24" cy="24" r="1.5" fill="#0f172a" />
+                <circle cx="23" cy="15" r="1" fill="#0f172a" />
+                <ellipse cx="20" cy="20" rx="18" ry="5" transform="rotate(-25 20 20)" stroke="#ffffff" stroke-width="2" fill="none" />
+                <circle cx="34" cy="12" r="2.5" fill="#ffffff" />
+            </svg>
+            <div class="logo-text">SPACE<span>BATTLES</span></div>
+        </a>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="about.html" class="active">Об игре</a>
+            <a href="process.html">Процесс создания</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Об игре</h1>
+
+        <div class="card">
+            <h2>Описание проекта</h2>
+            <p>SpaceBattles — это мой учебный проект, представляющий собой двумерный космический шутер (2D top-down shooter). Игрок управляет космическим истребителем и отражает атаки вражеских кораблей. Цель игры — набрать как можно больше очков, продержавшись как можно дольше.</p>
+        </div>
+
+        <div class="card">
+            <h2>Игровой процесс и особенности</h2>
+            <p>Игра выполнена в классическом жанре аркадного шутера. Враги появляются в верхней части экрана и движутся вниз. Задача игрока — вовремя уворачиваться от их атак и уничтожать противников выстрелами.</p>
+            <p>В игру внедрена полноценная система интерфейса:</p>
+            <ul style="margin-left: 20px; color: #e2e8f0; line-height: 1.6; margin-bottom: 15px;">
+                <li><strong>Главное меню:</strong> позволяет начать игру и увидеть текущий рекорд.</li>
+                <li><strong>Система счета:</strong> очки начисляются за уничтожение врагов прямо во время игры.</li>
+                <li><strong>Экран Game Over:</strong> при поражении игроку предлагается начать заново или вернуться в главное меню.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Управление</h2>
+            <p><strong>Клавиши W, A, S, D</strong> — перемещение корабля в пространстве.</p>
+            <p><strong>Левая кнопка мыши (ЛКМ)</strong> — выстрел.</p>
+        </div>
+
+        <div class="card">
+            <h2>Использованные технологии</h2>
+            <p>— Игровой движок: <strong>Unity</strong></p>
+            <p>— Язык программирования (скрипты игры): <strong>C#</strong></p>
+            <p>— Среда разработки: <strong>VS Code</strong></p>
+            <p>— Формат публикации: <strong>WebGL</strong> (позволяет запускать игру в браузере без скачивания)</p>
+            <p>— Сайт: <strong>HTML, CSS, JavaScript</strong> (хостинг на GitHub Pages)</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>2026 &copy; Проект студента IT-TOP Academy. Игра SpaceBattles.</p>
+    </footer>
+</body>
+</html>

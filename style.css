@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Roboto:wght@300;400;500&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #0d041c; 
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+body::before {
+    content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; 
+    background-image: 
+        radial-gradient(2px 2px at 20px 30px, #ffffff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 40px 70px, #ffffff, rgba(0,0,0,0)),
+        radial-gradient(1px 1px at 90px 40px, #ffffff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 160px 120px, #ffffff, rgba(0,0,0,0)),
+        radial-gradient(1px 1px at 230px 60px, #ffffff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 300px 150px, #ffffff, rgba(0,0,0,0)),
+        radial-gradient(1px 1px at 350px 200px, #ffffff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 400px 80px, #ffffff, rgba(0,0,0,0));
+    background-size: 500px 250px; background-repeat: repeat; animation: twinkle 4s infinite alternate ease-in-out; 
+}
+
+@keyframes twinkle { 0% { opacity: 0.4; } 100% { opacity: 1; } }
+
+header {
+    background: #0f172a; padding: 15px 40px; position: sticky; top: 0; z-index: 100;
+    border-bottom: 1px solid #1e293b; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+}
+
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.logo svg { transition: transform 0.3s ease; }
+.logo:hover svg { transform: scale(1.1) rotate(-10deg); }
+.logo-text { font-family: 'Montserrat', sans-serif; font-size: 22px; font-weight: 800; color: #ffffff; letter-spacing: 1px; }
+.logo-text span { color: #60a5fa; }
+
+nav a {
+    font-family: 'Montserrat', sans-serif; color: #cbd5e1; text-decoration: none;
+    margin-left: 25px; font-size: 15px; font-weight: 600; transition: color 0.3s ease; padding: 5px 0;
+}
+nav a:hover, nav a.active { color: #ffffff; border-bottom: 2px solid #ffffff; }
+
+main {
+    max-width: 1100px; margin: 0 auto; padding: 60px 20px;
+    min-height: calc(100vh - 200px); position: relative; z-index: 1; 
+}
+
+h1, h2, h3 { font-family: 'Montserrat', sans-serif; color: #ffffff; }
+h1 { font-size: 42px; margin-bottom: 20px; text-align: center; text-shadow: 0 0 15px rgba(96, 165, 250, 0.6); }
+h2 { font-size: 24px; color: #ffffff; margin-bottom: 15px; }
+p { font-size: 17px; line-height: 1.7; margin-bottom: 15px; color: #e2e8f0; }
+
+.card { background: rgba(15, 23, 42, 0.8); border: 1px solid #1e293b; border-radius: 8px; padding: 30px; margin-bottom: 25px; }
+code { background: #1e293b; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+
+footer { text-align: center; padding: 25px; color: #94a3b8; font-size: 14px; border-top: 1px solid rgba(255, 255, 255, 0.1); position: relative; z-index: 1; }
+.hero { text-align: center; padding: 40px 20px; }
+.hero .subtitle { font-size: 20px; color: #cbd5e1; margin-bottom: 30px; }
+
+@media (max-width: 700px) {
+    header { padding: 15px 20px; justify-content: center; }
+    nav a { margin: 5px 10px; font-size: 14px; }
+    h1 { font-size: 32px; } main { padding: 30px 15px; }
+    .logo-text { font-size: 18px; } .logo svg { width: 32px; height: 32px; }
+}

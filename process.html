@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceBattles — Процесс создания</title>
+    
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='10' fill='%2360a5fa' /%3E%3Cellipse cx='16' cy='16' rx='15' ry='5' transform='rotate(-25 16 16)' stroke='%23ffffff' stroke-width='2' fill='none' /%3E%3C/svg%3E">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="10" fill="#60a5fa" />
+                <circle cx="16" cy="17" r="2" fill="#0f172a" />
+                <circle cx="24" cy="24" r="1.5" fill="#0f172a" />
+                <circle cx="23" cy="15" r="1" fill="#0f172a" />
+                <ellipse cx="20" cy="20" rx="18" ry="5" transform="rotate(-25 20 20)" stroke="#ffffff" stroke-width="2" fill="none" />
+                <circle cx="34" cy="12" r="2.5" fill="#ffffff" />
+            </svg>
+            <div class="logo-text">SPACE<span>BATTLES</span></div>
+        </a>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="about.html">Об игре</a>
+            <a href="process.html" class="active">Процесс создания</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Процесс создания проекта</h1>
+        <p style="text-align:center; margin-bottom: 40px;">Пошаговое описание разработки игры и сайта</p>
+
+        <div class="card">
+            <h2>Этап 1. Разработка игры на Unity</h2>
+            <p><strong>Создание сцены и персонажа:</strong> На начальном этапе я создал 2D-проект в Unity. Добавил спрайт космического корабля и написал скрипт для его перемещения (WASD). Для написания кода на C# я использовал редактор <strong>VS Code</strong>.</p>
+            <p><strong>Реализация стрельбы:</strong> Создал префаб (шаблон) пули и настроил ее появление при клике левой кнопкой мыши (ЛКМ). В скрипт добавил функцию удаления пуль за пределами экрана, чтобы игра не замедлялась.</p>
+            <p><strong>Враги и физика:</strong> Добавил вражеские объекты и настроил коллайдеры для обработки столкновений.</p>
+            <p><strong>Интерфейс и логика (UI):</strong> Создал отдельную сцену для Главного меню. Добавил экран Game Over, который появляется при поражении. Реализовал систему начисления очков и сохранения рекорда.</p>
+        </div>
+
+        <div class="card">
+            <h2>Этап 2. Экспорт игры и создание сайта</h2>
+            <p><strong>Сборка в WebGL:</strong> Для того чтобы играть в браузере, я экспортировал проект в формат WebGL. В настройках публикации (Publishing Settings) я отключил сжатие файлов, чтобы игра запускалась на сервере корректно.</p>
+            <p><strong>Верстка сайта:</strong> Для сайта я использовал HTML, CSS и JavaScript. Работал в редакторе <strong>VS Code</strong> с расширением Live Server. Дизайн выполнен в космической тематике с использованием анимаций.</p>
+            <p><strong>Публикация:</strong> Все файлы проекта были загружены в репозиторий на GitHub. С помощью сервиса GitHub Pages сайт был опубликован в интернете, а игра встроена на главную страницу через тег iframe.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>2026 &copy; Проект студента IT-TOP Academy. Игра SpaceBattles.</p>
+    </footer>
+</body>
+</html>
